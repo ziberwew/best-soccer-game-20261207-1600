@@ -1,0 +1,18 @@
+[
+  {
+    "name": "1-cover.jpg",
+    "query": "?shot=1-cover&seed=1"
+  },
+  {
+    "name": "2-play.jpg",
+    "query": "?shot=2-play&seed=1"
+  },
+  {
+    "name": "3-goal.jpg",
+    "query": "?shot=3-goal&seed=1"
+  },
+  {
+    "name": "4-end.jpg",
+    "query": "?shot=4-end&seed=1"
+  }
+]
